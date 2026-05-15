@@ -5,10 +5,10 @@ import Logo from "../../assets/images-removebg-preview.png";
 const NavBar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const navigation = [
-    { name: "Produto", href: "#" },
-    { name: "Categoria", href: "#" },
-    { name: "sobre", href: "#" },
-    { name: "Contato", href: "#" },
+    { name: "Produto", href: "/produtos" },
+    { name: "Categoria", href: "/categoria" },
+    { name: "sobre", href: "/sobre" },
+    { name: "Contato", href: "/contato" },
   ];
 
   return (
@@ -18,7 +18,7 @@ const NavBar = () => {
         className="flex items-center justify-between p-6 lg:px-8"
       >
         <div className="flex lg:flex-1">
-          <a href="#" className="-m-1.5 p-1.5">
+          <a href="/" className="-m-1.5 p-1.5">
             <span className="sr-only">Your Company</span>
             <img alt="" src={Logo} className="h-8 w-auto bg-transparent" />
           </a>
