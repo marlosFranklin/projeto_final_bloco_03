@@ -5,10 +5,8 @@ import Logo from "../../assets/images-removebg-preview.png";
 const NavBar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const navigation = [
-    { name: "Produto", href: "/produtos" },
     { name: "Categoria", href: "/categoria" },
-    { name: "sobre", href: "/sobre" },
-    { name: "Contato", href: "/contato" },
+    { name: "Cadastrar", href: "/cadastrarcategoria" },
   ];
 
   return (
@@ -28,10 +26,7 @@ const NavBar = () => {
             type="button"
             onClick={() => setMobileMenuOpen(true)}
             className="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-200"
-          >
-            {/*  <span className="sr-only">Open main menu</span>
-            <Bars3Icon aria-hidden="true" className="size-6" /> */}
-          </button>
+          ></button>
         </div>
         <div className="hidden lg:flex lg:gap-x-12">
           {navigation.map((item) => (
@@ -44,11 +39,7 @@ const NavBar = () => {
             </a>
           ))}
         </div>
-        <div className="hidden lg:flex lg:flex-1 lg:justify-end">
-          <a href="#" className="text-sm/6 font-semibold text-white">
-            Log in <span aria-hidden="true">&rarr;</span>
-          </a>
-        </div>
+        <div className="hidden lg:flex lg:flex-1 lg:justify-end"></div>
       </nav>
       <Dialog
         open={mobileMenuOpen}
@@ -68,8 +59,7 @@ const NavBar = () => {
               className="-m-2.5 rounded-md p-2.5 text-gray-200"
             >
               <span className="sr-only">Close menu</span>
-              {/*                 <XMarkIcon aria-hidden="true" className="size-6" />
-               */}{" "}
+              {/*   <XMarkIcon aria-hidden="true" className="size-6" /> */}
             </button>
           </div>
           <div className="mt-6 flow-root">
